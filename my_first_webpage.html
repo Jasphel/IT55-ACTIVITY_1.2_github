@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>MY FIRST WEBPAGE</title>
+	<meta charset="UTF-8">
+	<meta name="description" content="This is my first HTML page.">
+	<meta name="keywords" content="HTML, beginner, web development">
+	<meta name="author" content="Your Name">
+
+	<style>
+		body { font-family: Arial, sans-serif; background-color: #f5f5f5; }
+		h1 { color: #2c3e50; }
+		p { line-height: 1.5; }
+		.highlight { background-color: cyan; }
+	</style>
+
+	<script>
+		function greet() {
+		alert("HELLO ˶ᵔ ᵕ ᵔ˶");
+		}
+	</script>
+</head>
+
+<body onload="greet()">
+	<h1>Welcome to my First WEBPAGE!</h1>
+    <p class="highlight" > MY NAME IS CLAIRE JASPER MANCAWAN </p>
+	<p> This page is dedicated to the <b>people</b> who wants to know my <i>personality</i>. </p>
+    
+	<h2> CONTENTS </h2> 
+
+	<ul>
+		<li> MY FAVORITE HOMEMADE ICED TEA RECIPE </li>
+		<li> MY FAVORITE SONG </li>
+        <li> MY FAVORITE ANIME </li>
+		<li> MY FAVORITE GAME </li>
+	</ul>
+ 
+    <br><br>
+
+	<h2> MY FAVORITE HOMEMADE ICED TEA RECIPE </h2>
+	<ol>
+		<li> Brew your tea (any tea of your preference) for five minutes. </li>
+		<li> In the meantime, get another cup (where your Iced Tea will be served). </li>
+		<li> Put honey and freshly squeezed lemon juice </li>
+        <li> After your tea is brewed, pour it to cup and stir it well. Make sure the honey and lemon juice is mixed well. </li>
+        <li> Put ice cubes on top of your drink and any garnish of your preference. </li>
+	</ol>
+	<p>Visit <a href="https://natashaskitchen.com/iced-tea-recipe/" target="_blank"> Natasha's Homemade Iced Tea </a> for more recipes and infos. </p>
+    <!--  adding anchor link is so convenient. the best ting i learmed in this activity  -->
+
+
+    <h2>MY FAVORITE SONG</h2>
+    <audio controls>
+        <source src="LAUFEY - LOVESICK (LIVE FROM HOME).mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div style="border:1px solid #000; padding:5px; margin-top:5px;">
+            <p> This is my favorite artist, <span style="color:blue;">LAUFEY .</span> Laufey Lín Bing Jónsdóttir, 
+                known mononymously as Laufey, is an Icelandic singer-songwriter and musician. 
+                She rose to prominence in the early 2020s for her success as a jazz-inspired pop artist.
+                Laufey's ascent to musical stardom soared to even greater heights after the release of Bewitched, 
+                resulting in her first ever Grammy award for Best Traditional Pop Vocal Album. </p>
+            <p>Support <a href="https://shopasia.laufeymusic.com/?srsltid=AfmBOooZCaPuJi-glhkmoPSpjUwC5yCyatO2NaA4P5CUxmgHSsvuANH5" target="_blank"> LAUFEY MERCH! </a> Laufey through this link. </p>
+        </div>
+
+
+
+    <h2> MY FAVORITE ANIME </h2>
+    <video width="1000" height="600" controls>
+        <source src="Hunter X Hunter Set 1- Official Extended Trailer.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+        <div style="border:1px solid #000; padding:5px; margin-top:5px;">
+            <p> This is my favorite anime, <span style="color:red;">HUNTER x HUNTER.</span> It's about Gon's (the main character)
+            journey to find his father who abandoned him to pursue his passion as a hunter but also along the way, his journey with his friends.</p>
+    
+        </div>
+        <!--  i wanna yap more about this anime  -->
+
+
+    <h2> MY FAVORITE GAME </h2>
+    <img src="OMORI HEADSPACE.png" alt="THE HEADSPACE" width="1300">
+        <!--  learning how to use <div> and <span>  -->
+        <div style="border:1px solid #000; padding:10px; margin-top:10px;">
+            <p> This is my favorite game <span style="color:purple;">OMORI</span> and this game saved my 
+            <span style="font-weight:bold;">LIFE.</span> It might look like a bright and just a cozy RPG on the 
+            outside but it has some dark elements as you progress through the story. It taught the meaning of 
+            <span style="font-weight:bold;">love and acceptance</span>
+            in the most heartbreaking but also, healing, way you could imagine. 
+            It inspired me to make games that would also inspire people just like how it did to me. 
+            Please give it a try.</p>
+            <p>Visit <a href="https://omori.fandom.com/wiki/OMORI" target="_blank"> OMORI WIKI </a> for more infos. </p>
+        </div>
+    
+        <!--  got the hang of it but i still want to make the boxes cooler but i dont have much time  -->
+
+    <h2>Class Schedule</h2>
+    <table border="1" cellpadding="5">
+    <tr>
+        <th>Education Level</th>
+        <th>School</th>
+    </tr>
+    <tr>
+        <td>Pre-school</td>
+        <td>Christian Academy School</td>
+    </tr>
+    <tr>
+        <td>Elementary</td>
+        <td>Manolo Fortich Central Elementary School</td>
+    </tr>
+    <tr>
+        <td>High School</td>
+        <td>Manolo Fortich National High School</td>
+    </tr>
+    <tr>
+        <td>Senior High School</td>
+        <td>Manolo Fortich Central Elementary School</td>
+    </tr>
+    <tr>
+        <td>College</td>
+        <td>Central Mindanao University</td>
+    </tr>
+    </table>
+
+
+    <h2>Contact Me</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message"></textarea><br><br>
+
+        <input type="submit" value="Send">
+    </form>
+    
+</body>
+</html>
